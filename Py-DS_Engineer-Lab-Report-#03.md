@@ -18,7 +18,7 @@
 
 <hr>
 
-## Lab #03-3 Find numbers between 1500-2700 divided by 7 and are multiples of 5
+## Lab #03-3 Tic Tac Toe Game
 ![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab03/Results/Lab03-3%20Spot%20Taken.png)<br><br>
 > ### 
 > ### 
