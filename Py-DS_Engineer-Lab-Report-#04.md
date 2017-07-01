@@ -1,0 +1,13 @@
+# Python Programming for Data Scientists & Engineers Lab #04
+## Lab #04-1 Dictionary Operations
+![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-2%20Conditional%20Statement%20%26%20Loops.png)<br><br>
+> ### a)
+> ### b)
+> ### c)
+
+<hr>
+
+## Lab #04-2 Conditional Statements + Loops for sets
+![]()<br><br>
+> ### a)
+> ### b)
