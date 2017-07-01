@@ -1,9 +1,9 @@
 # Python Programming for Data Scientists & Engineers Lab #04
 ## Lab #04-1 Dictionary Operations
 ![]()<br><br>
-> ### a)
+> ### a) Transform a dictionary into an OrderedDict by using `OrderedDict` in library `collections`.
 > ### b)
-> ### c)
+> ### c) Add up the value of the dictionary by using `sum` and update the result to the same key.
 
 <hr>
 
