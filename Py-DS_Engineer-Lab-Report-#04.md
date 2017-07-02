@@ -2,6 +2,7 @@
 ## Lab #04-a Ordered Dictionary
 ![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-a%20Ordered%20Dictionary.png)<br><br>
 > ### Transform a dictionary into an OrderedDict by using `OrderedDict` in library `collections`.
+> ### Sorted key and value in the dictionary using `lambda`. Index[0] is for key and index[1] for value.
 
 <hr>
 
