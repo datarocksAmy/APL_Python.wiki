@@ -8,7 +8,7 @@
 ## Lab #04-b Mash Dictionaries
 ![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-b%20Mash%20Orginial.png)<br><br>
 > ### 
-![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-b%20Mash%20Updated.png)<br><br>
+![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-b%20Mash%20Update.png)<br><br>
 > ### 
 
 <hr>
