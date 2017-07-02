@@ -14,8 +14,12 @@
 <hr>
 
 ## Lab #04-c Comma Separated Sequence
-![]()<br><br>
+![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-c%20CommaSeparated_Word.png)<br><br>
 > ### 
+
+![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab04/Results/4-c%20CommaSeparated_Sentence.png)<br><br>
+> ### 
+
 <hr>
 
 ## Lab #04-d Symmetric Difference
