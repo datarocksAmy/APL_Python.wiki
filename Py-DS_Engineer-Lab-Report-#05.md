@@ -1,9 +1,9 @@
 # Python Programming for Data Scientists & Engineers Lab #05
 ## Lab #05-1 Library Management System
-![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab03/Results/Lab03-2%20AscendingTuple.png)<br><br>
-> ### 
-> ### 
-> ### 
+![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab05/Results/Librarian.png)<br><br>
+> ### Five classes are created : Person, Student, Member, Book, Librarian.
+> ### The Student and Memeber classes are inherited from Person for further status specification purpose.
+> ### Librarian has the greatest power of all : it inherited from Person and Book, so basically everything.
 
 
 <hr>
