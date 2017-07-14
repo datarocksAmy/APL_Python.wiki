@@ -28,11 +28,7 @@
 <hr>
 
 ## Lab #05-3 Game Of Life (Unfinished)
-![]()<br><br>
-> ### 
-> ### 
-> ### 
+![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab05/Results/Game%20of%20Life.png)<br><br>
+> ### I haven't gotten enough time to finish this up but the concept is to create 4 functions to determine the state for the cell and its surrounding.
+> ### Then these functions will be called based on the cell value on the randomly assigned 10 x 10 board to determine the condition.
 
-
-
-<hr>
