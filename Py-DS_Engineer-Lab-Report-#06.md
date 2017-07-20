@@ -58,7 +58,7 @@
 <hr>
 
 ## Lab #06-2 Spectral + Hierarchical Clustering
-### Spectral Clustering a.k,a. Graphic Clustering
+### Spectral Clustering a.k.a. Graphic Clustering
 > ### For spatial data, a graph formed by distances of points will be induced.The Spectral Clustering will then look at eigenvectors of the Laplacian of the graph to attempt to find a good (low dimensional) embedding of the graph into Euclidean space. 
 > ### This technique is to find a transfornation of the graph to present manifold thathe the data is assumed to land on.
 > ### * Weaknesses : Partitioning is still polluting data with noise.
