@@ -21,7 +21,12 @@
 > ### * Weaknesses : Partitioning is still polluting data with noise.
 > ### * Intuitive Parameters : Clustering number must be specifyour or hopefully find a 'suitabele' one through a range of parameters.
 > ### * Stability : A little bit more stable than K-mean due to the transformation but still suffer from some issues.
-> ### * Performance : A slower algorithm since spatial data don't have a sparse grpah ( unless we prep it by purselves).
+> ### * Performance : A slower algorithm since spatial data don't have a sparse grpah ( unless we prep it by ourselves).
 
 
-### Hierarchical Clustering
+### Hierarchical Clustering a.k.a. HCA
+> ### Build nested clusters by splitting or merging them successively. This algorithm is usually represented as a tree or dendrogram.
+> ### * Two types : 
+> ### 1. Agglomerative - A "bottom up" approach, each observation starts in its own cluster and pairs of clusters are merged as one moves up the hierarchy.
+> ### 2. Divisive - A "top down" approach, all observations start in one cluster and splits are performed recursively as one moves down the hierarchy.
+> ### * Performance : Too slow for large datasets.
