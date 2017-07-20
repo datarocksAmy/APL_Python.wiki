@@ -18,10 +18,10 @@
 ### Spectral Clustering a.k,a. Graphic Clustering
 > ### For social data, a graph formed by distances of points will be induced.The Spectral Clustering will then look at eigenvectors of the Laplacian of the graph to attempt to find a good (low dimensional) embedding of the graph into Euclidean space. 
 > ### This technique is to find a transfornation of the graph to present manifold thathe the data is assumed to land on.
-> ### Weaknesses : Partitioning is still polluting data with noise.
-> ### Intuitive Parameters : Clustering number must be specifyour or hopefully find a 'suitabele' one through a range of parameters.
-> ### Stability : A little bit more stable than K-mean due to the transformation but still suffer from some issues.
-> ### Performance : A slower algorithm since spatial data don't have a sparse grpah ( unless we prep it by purselves).
+> ### * Weaknesses : Partitioning is still polluting data with noise.
+> ### * Intuitive Parameters : Clustering number must be specifyour or hopefully find a 'suitabele' one through a range of parameters.
+> ### * Stability : A little bit more stable than K-mean due to the transformation but still suffer from some issues.
+> ### * Performance : A slower algorithm since spatial data don't have a sparse grpah ( unless we prep it by purselves).
 
 
 ### Hierarchical Clustering
