@@ -23,6 +23,7 @@
 > ### * Stability : A little bit more stable than K-mean due to the transformation but still suffer from some issues.
 > ### * Performance : A slower algorithm since spatial data don't have a sparse grpah ( unless we prep it by ourselves).
 
+<br>
 
 ### Hierarchical Clustering a.k.a. HCA
 > ### Build nested clusters by splitting or merging them successively. This algorithm is usually represented as a tree or dendrogram.
