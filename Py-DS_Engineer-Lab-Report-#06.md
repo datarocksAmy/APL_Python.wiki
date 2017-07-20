@@ -38,7 +38,9 @@
 
 ## Lab #06-2 Spectral + Hierarchical Clustering
 ### Spectral Clustering a.k.a. Graphic Clustering
-![](http://www.centerspace.net/blog/wp-content/uploads/2009/12/hierarchical21.png)<br><br>
+![](https://www.google.com/search?rlz=1C1CHBF_enUS728US728&biw=1706&bih=815&tbm=isch&sa=1&q=clusters+found+by+spectral&oq=clusters+found+by+spectral&gs_l=img.3...3035.3987.0.4163.6.6.0.0.0.0.56.309.6.6.0....0...1.1.64.img..0.0.0.KXjmfDFdmdM#imgrc=61iUCch_HmyoQM:)
+_source: http://hdbscan.readthedocs.io/en/latest/comparing_clustering_algorithms.html_
+
 > ### For spatial data, a graph formed by distances of points will be induced.The Spectral Clustering will then look at eigenvectors of the Laplacian of the graph to attempt to find a good (low dimensional) embedding of the graph into Euclidean space. 
 > ### This technique is to find a transfornation of the graph to present manifold thathe the data is assumed to land on.
 > ### * Weaknesses : Partitioning is still polluting data with noise.
@@ -46,11 +48,24 @@
 > ### * Stability : A little bit more stable than K-mean due to the transformation but still suffer from some issues.
 > ### * Performance : A slower algorithm since spatial data don't have a sparse grpah ( unless we prep it by ourselves).
 
+
 <br>
 
+> ### [Spectral Clustering Example](http://scikit-learn.org/stable/auto_examples/cluster/plot_segmentation_toy.html)
+
+<hr>
+
 ### Hierarchical Clustering a.k.a. HCA
+![](http://www.centerspace.net/blog/wp-content/uploads/2009/12/hierarchical21.png)<br>
+_source: https://www.centerspace.net/clustering-analysis-part-iii-hierarchical-cluster-analysis_
+
+
 > ### Build nested clusters by splitting or merging them successively. This algorithm is usually represented as a tree or dendrogram.
 > ### * Two types : 
-> ### 1. Agglomerative - A "bottom up" approach, each observation starts in its own cluster and pairs of clusters are merged as one moves up the hierarchy.
-> ### 2. Divisive - A "top down" approach, all observations start in one cluster and splits are performed recursively as one moves down the hierarchy.
+> ###  --- 1. Agglomerative - A "bottom up" approach, each observation starts in its own cluster and pairs of clusters are merged as one moves up the hierarchy.
+> ### --- 2. Divisive - A "top down" approach, all observations start in one cluster and splits are performed recursively as one moves down the hierarchy.
 > ### * Performance : Too slow for large datasets.
+
+<br>
+
+> ### [Hierarchical Clustering Example](http://scikit-learn.org/stable/auto_examples/cluster/plot_ward_structured_vs_unstructured.html#sphx-glr-auto-examples-cluster-plot-ward-structured-vs-unstructured-py)
