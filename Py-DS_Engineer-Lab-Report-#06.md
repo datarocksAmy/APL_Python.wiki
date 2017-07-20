@@ -30,7 +30,7 @@
 <hr>
 
 ## Lab #06-1-2 K-Mean Clustering
-### DATASET : [tshirt-H.csv](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)http://www.kosbie.net/cmu/fall-10/15-110/handouts/notes-clustering/notes-clustering.html)
+>### DATASET : [tshirt-H.csv](http://www.kosbie.net/cmu/fall-10/15-110/handouts/notes-clustering/notes-clustering.html)
 
 ![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab06/Results/KM_Tshirt_Size.png)<br><br>
 > ### A small dataset ( 23 people ) with their names, heights and weights is used in this case. For siplicity on clustering a fairly small dataset, one iteration of K-mean Clustering was simutated throughout the process into 4 Clusters. The labeling will be assigned back to the data so each person will know what size of the T-shirt they're having! And for the company, they'll be able to determine the quantity and size range based on customers' weights and heights.
