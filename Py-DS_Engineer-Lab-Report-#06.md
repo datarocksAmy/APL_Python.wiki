@@ -1,33 +1,31 @@
 # Python Programming for Data Scientists & Engineers Lab #06
 ## Lab #06-1 Linear Regression in Tensorflow + Training & Testing Cost
 
-> ### DATASET
-> [Forest File from UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
+> ### DATASET : [Forest File from UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
+
+<hr>
 
 > ### I split the datasets into 85% training and 15% testing and ran the linear regression, optimization using tensorflow in python.
 > ### There is still a lot of noise in the data so the Absolute Mean Square Difference between training and testing is still high. Some ways to improve is to retrain the data and adjust based on the testing result so the accuracy can be improved. From training and testing plot, we can see that the data is improving (Error is less than the raw data) but still not good enough. There is definitely more training to be done!
 
+<hr>
+
 > ### * Training Cost
-> <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Cost.png)<br><br>
 
 <hr>
 
 > ### * Training Result
-> <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Result.png)<br><br>
 
 <hr>
 
 > ### * Testing Result
-> <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Testing%20Result.png)<br><br>
 
-> <br>
+<hr>
 
-> * TensorFlow Final Result
-
-> <br>
+> ### * TensorFlow Final Result
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/TensorFlow%20Result.png)<br><br>
 <hr>
 
