@@ -38,7 +38,7 @@
 
 ## Lab #06-2 Spectral + Hierarchical Clustering
 ### Spectral Clustering a.k.a. Graphic Clustering
-![](https://www.google.com/search?rlz=1C1CHBF_enUS728US728&biw=1706&bih=815&tbm=isch&sa=1&q=clusters+found+by+spectral&oq=clusters+found+by+spectral&gs_l=img.3...3035.3987.0.4163.6.6.0.0.0.0.56.309.6.6.0....0...1.1.64.img..0.0.0.KXjmfDFdmdM#imgrc=61iUCch_HmyoQM:)
+![](http://hdbscan.readthedocs.io/en/latest/_images/comparing_clustering_algorithms_21_0.png)
 _source: http://hdbscan.readthedocs.io/en/latest/comparing_clustering_algorithms.html_
 
 > ### For spatial data, a graph formed by distances of points will be induced.The Spectral Clustering will then look at eigenvectors of the Laplacian of the graph to attempt to find a good (low dimensional) embedding of the graph into Euclidean space. 
