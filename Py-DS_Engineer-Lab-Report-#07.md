@@ -9,3 +9,5 @@
 > ### I dumped the results to Tableau to visualize the results. ( yay! graphs are always better than words. :) )
 > ### Since the article is about men, the winner word is of course, "men".  Second from the list is "women". ( Most likely, women is the comparison group in a household. Thus, it makes sense to be the second most used words in this article. )
 > ### This mapping technique screened out a lot of words that can probably be counted toward the frequency. That's one of the reasons a lot of words ( small circles going outward ) have only one count.
+> ### Sentences that contains top 5 words can be found [here](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab07/Results/sentences.txt).
+> ### Full list of words with frequencies can be found [here](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab07/Results/summary.txt).
