@@ -4,7 +4,7 @@
 >![](https://github.com/datarocksAmy/APL_Python/blob/master/Lab%20Assignment/Lab08/Results/BabyBoyName.png)
 
 > ### Popular Baby Names 2016 National Data from <a href="https://www.ssa.gov/oact/babynames/limits.html"> Social Security </a> is used as the data source.
-> ### Girls and boys names are separates into different groups then breakdowns into characters.
+> ### Girls and boys names are separates into different groups then breakdown into characters.
 > ### Occurrences of each character is counted then characters and counts are parsed into two lists. These two lists are parameters to generate a random series of characters weighted by their occurrences. Meaning, if a letter shows up more in a name, then it has a higher chance of getting selected.
 > ### nltk package is used to check if the word exists or not. If not, the program will pick another list of letters until the word is a real word.
 > ### User will be asked to enter if they want a boy or girl name and how many characters they want it to be.
